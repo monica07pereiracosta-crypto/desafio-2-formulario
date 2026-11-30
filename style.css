@@ -1,0 +1,287 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FFF3E9;
+    color: #422D29;
+    min-height: 100vh;
+}
+
+.pagina {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    background: #FFFFFF;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(110, 60, 45, 0.12);
+}
+
+.formulario {
+    padding: 48px 50px 30px;
+}
+
+.marca {
+    color: #C56A56;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cabecalho h1 {
+    font-size: 32px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    color: #542F28;
+}
+
+.cabecalho p {
+    font-size: 14px;
+    color: #927F78;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.campo {
+    margin-bottom: 17px;
+    width: 100%;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #62463E;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #E9DCD4;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 13px;
+    color: #493A35;
+    background: #FFFCFA;
+    font-family: inherit;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #C56A56;
+    box-shadow: 0 0 0 3px rgba(197, 106, 86, 0.10);
+}
+
+.linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.erro {
+    display: block;
+    color: #C0392B;
+    font-size: 11px;
+    margin-top: 5px;
+    min-height: 13px;
+}
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 5px 0 0;
+}
+
+.termos input {
+    margin-top: 3px;
+    accent-color: #C56A56;
+}
+
+.termos label {
+    font-size: 12px;
+    color: #76645D;
+    line-height: 1.5;
+}
+
+button {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 9px;
+    background: #B95F4C;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 17px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #934636;
+}
+
+.sucesso {
+    color: #287A49;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    font-size: 11px;
+    color: #A18C83;
+    margin-top: 25px;
+}
+
+.painel {
+    background: linear-gradient(145deg, #8D3F32, #C56A56, #E99A83);
+    color: white;
+    padding: 55px 45px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.conteudo-painel {
+    position: relative;
+    z-index: 1;
+}
+
+.detalhe {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    opacity: 0.85;
+}
+
+.painel h2 {
+    font-size: 34px;
+    line-height: 1.25;
+    margin-top: 22px;
+    max-width: 340px;
+}
+
+.painel p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 17px;
+    max-width: 300px;
+    color: #FFF0E9;
+}
+
+.ilustracao {
+    height: 230px;
+    position: relative;
+    margin-top: 35px;
+}
+
+.cartao {
+    position: absolute;
+    width: 220px;
+    height: 145px;
+    background: #FFF3E9;
+    color: #8D3F32;
+    border-radius: 14px;
+    padding: 25px;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    box-shadow: 0 12px 25px rgba(70, 30, 20, 0.18);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cartao span {
+    font-size: 25px;
+}
+
+.cartao strong {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.livro {
+    position: absolute;
+    width: 100px;
+    height: 25px;
+    border-radius: 5px;
+    bottom: 15px;
+    left: 50%;
+}
+
+.livro1 {
+    background: #F5C7A9;
+    transform: translateX(-50%) rotate(8deg);
+}
+
+.livro2 {
+    background: #FFE5D5;
+    transform: translateX(-50%) rotate(-5deg);
+    bottom: 40px;
+}
+
+.rodape-painel {
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+@media (max-width: 800px) {
+    .container {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+    }
+
+    .painel {
+        min-height: 420px;
+        padding: 40px;
+    }
+
+    .painel h2 {
+        font-size: 28px;
+    }
+
+    .formulario {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 420px) {
+    .linha {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .formulario {
+        padding: 30px 20px;
+    }
+
+    .painel {
+        padding: 35px 25px;
+    }
+}

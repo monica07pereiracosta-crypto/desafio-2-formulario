@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa Trilhas | Inscrição</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="pagina">
+    <main class="container">
+
+        <section class="formulario">
+            <header class="cabecalho">
+                <span class="marca">PROGRAMA TRILHAS</span>
+                <h1>Vamos começar?</h1>
+                <p>Preencha seus dados para realizar sua inscrição.</p>
+            </header>
+
+            <form id="formularioInscricao" novalidate>
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" placeholder="Monica e Jessica">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="nascimento">Data de nascimento</label>
+                        <input type="date" id="nascimento">
+                        <small class="erro"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cpf">CPF</label>
+                        <input type="text" id="cpf" placeholder="000.000.000-00" maxlength="14">
+                        <small class="erro"></small>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo">
+                        <option value="">Selecione</option>
+                        <option value="Feminino">Feminino</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Outro">Outro</option>
+                        <option value="Prefiro não informar">Prefiro não informar</option>
+                    </select>
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seuemail@exemplo.com">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(00) 00000-0000" maxlength="15">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="termos">
+                    <input type="checkbox" id="termos">
+                    <label for="termos">
+                        Declaro que as informações fornecidas são verdadeiras.
+                    </label>
+                </div>
+
+                <small class="erro" id="erroTermos"></small>
+
+                <button type="submit">Finalizar inscrição</button>
+
+                <p id="mensagemSucesso" class="sucesso" role="status"></p>
+
+            </form>
+
+            <footer>
+                Desenvolvido por Monica e Jessica
+            </footer>
+        </section>
+
+        <aside class="painel">
+            <div class="conteudo-painel">
+                <span class="detalhe">SEU FUTURO COMEÇA AQUI</span>
+
+                <h2>O próximo capítulo da sua história começa aqui.</h2>
+
+                <p>
+                    Aprender abre portas, transforma caminhos
+                    e cria novas oportunidades.
+                </p>
+
+                <div class="ilustracao">
+                    <div class="livro livro1"></div>
+                    <div class="livro livro2"></div>
+
+                    <div class="cartao">
+                        <span>✦</span>
+                        <strong>Novos caminhos,<br>novas conquistas.</strong>
+                    </div>
+                </div>
+            </div>
+
+            <span class="rodape-painel">PROGRAMA TRILHAS</span>
+        </aside>
+
+    </main>
+</div>
+
+</body>
+</html>
